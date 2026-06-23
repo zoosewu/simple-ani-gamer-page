@@ -1,14 +1,16 @@
 // ==UserScript==
 // @name         SimpleAniGamerPage
 // @namespace    http://tampermonkey.net/
-// @version      2024-10-29
+// @version      1.0.1
 // @description  try to take over the world!
-// @author       You
+// @author       zoosewu
 // @match        https://home.gamer.com.tw/*
 // @match        https://forum.gamer.com.tw/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=gamer.com.tw
 // @grant        GM.addStyle
 // @require      https://cdnjs.cloudflare.com/ajax/libs/rxjs/7.8.1/rxjs.umd.min.js
+// @updateURL    https://github.com/zoosewu/simple-ani-gamer-page/releases/latest/download/simple-ani-gamer-page.user.js
+// @downloadURL  https://github.com/zoosewu/simple-ani-gamer-page/releases/latest/download/simple-ani-gamer-page.user.js
 // ==/UserScript==
 /*global rxjs*/
 
